@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Área do Paciente - Clínica Bem Estar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section class="painel-paciente">
+
+        <aside class="sidebar-paciente">
+            <div class="topo-sidebar">
+                <div class="icone-logo">+</div>
+                <h2>Clínica Bem Estar</h2>
+                <p>Área do Paciente</p>
+            </div>
+
+            <nav class="menu-paciente">
+                <a href="#inicio">Início</a>
+                <a href="#consultasPaciente">Minhas Consultas</a>
+                <a href="agendamento.html">Novo Agendamento</a>
+            </nav>
+
+            <a href="login.html" class="btn-sair">Sair</a>
+        </aside>
+
+        <main class="conteudo-paciente">
+
+            <header class="topo-paciente" id="inicio">
+                <div>
+                    <h1>Bem-vindo(a), Paciente</h1>
+                    <p>Acompanhe suas consultas agendadas.</p>
+                </div>
+            </header>
+
+            <section class="cards-paciente">
+                <div class="card-paciente">
+                    <h3>Consultas Agendadas</h3>
+                    <span id="totalConsultasPaciente">0</span>
+                </div>
+
+                <div class="card-paciente">
+                    <h3>Consultas Confirmadas</h3>
+                    <span id="totalConfirmadasPaciente">0</span>
+                </div>
+
+                <div class="card-paciente">
+                    <h3>Consultas Canceladas</h3>
+                    <span id="totalCanceladasPaciente">0</span>
+                </div>
+            </section>
+
+            <section class="bloco-paciente" id="consultasPaciente">
+                <div class="titulo-bloco">
+                    <h2>Minhas Consultas</h2>
+                    <p>Veja suas consultas e cancele caso necessário.</p>
+                </div>
+
+                <div id="listaConsultasPaciente">
+                    <p class="sem-consulta">Nenhuma consulta agendada no momento.</p>
+                </div>
+            </section>
+
+        </main>
+
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Clínica Bem Estar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <section class="pagina-login">
+
+        <div class="caixa-login">
+
+            <div class="logo-login">
+                <div class="icone-logo">+</div>
+                <h1>Clínica Bem Estar</h1>
+                
+            </div>
+
+            <h2>Entrar na sua conta</h2>
+
+            <form id="formLogin">
+                <label>Email</label>
+                <input type="email" placeholder="Digite seu email">
+
+                <label>Senha</label>
+                <input type="password" placeholder="Digite sua senha">
+
+                <label>Tipo de usuário</label>
+                <select id="tipoUsuario">
+                    <option value="paciente">Paciente</option>
+                    <option value="medico">Médico</option>
+                    <option value="recepcionista">Recepcionista</option>
+                    <option value="administrador">Administrador</option>
+                </select>
+
+                <a href="#" class="esqueci">Esqueceu sua senha?</a>
+
+                <button type="submit">Entrar</button>
+
+                <p class="criar-conta">
+                    Não possui conta?
+                    <a href="cadastro.html">Cadastrar-se</a>
+                </p>
+
+                <a href="index.html" class="voltar-inicio">← Voltar para o início</a>
+            </form>
+
+        </div>
+
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>

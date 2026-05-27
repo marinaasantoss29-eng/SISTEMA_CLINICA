@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendamento - MedAgende</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section class="pagina-agendamento">
+
+        <div class="caixa-agendamento">
+
+            <div class="logo-agendamento">
+                <div class="icone-logo">+</div>
+
+                <h1>Clínica Bem Estar</h1>
+
+                <p>Agendamento médico online</p>
+            </div>
+
+            <h2>Agendar Consulta</h2>
+
+            <form id="formAgendamento">
+
+                <label>Especialidade</label>
+                <select id="especialidadeAgendamento">
+                    <option value="">Selecione uma especialidade primeiro</option>
+                    <option value="clinica">Clínica Geral</option>
+                    <option value="cardiologia">Cardiologia</option>
+                    <option value="pediatria">Pediatria</option>
+                    <option value="dermatologia">Dermatologia</option>
+                    <option value="ginecologia">Ginecologia</option>
+                    <option value="ortopedia">Ortopedia</option>
+                    <option value="neurologia">Neurologia</option>
+                    <option value="oftalmologia">Oftalmologia</option>
+                    <option value="psicologia">Psicologia</option>
+                    <option value="endocrinologia">Endocrinologia</option>
+                    <option value="urologia">Urologia</option>
+                    <option value="nutricao">Nutrição</option>
+                    <option value="fonoaudiologia">Fonoaudiologia</option>
+                    <option value="geriatria">Geriatria</option>
+                    <option value="fisioterapia">Fisioterapia</option>
+                </select>
+
+                <label>Médico(a)</label>
+                <select id="medicoAgendamento">
+                    <option value="">Selecione uma especialidade primeiro</option>
+                </select>
+
+                <label>Data disponível</label>
+                <select id="dataAgendamento">
+                    <option value="">Selecione um médico primeiro</option>
+                </select>
+
+                <label>Horário disponível</label>
+                <select id="horarioAgendamento">
+                    <option value="">Selecione uma data primeiro</option>
+                </select>
+
+                <button type="submit" class="btn-concluido">
+                Concluído
+                </button>
+
+                
+            </form>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

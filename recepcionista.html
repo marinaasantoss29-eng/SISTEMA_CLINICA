@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Área da Recepcionista - Clínica Bem Estar</title>
+
+    <link rel="stylesheet" href="style.css">
+    <a href="#cadastroPaciente">Cadastrar Paciente</a>
+</head>
+<body>
+
+    <section class="painel-recepcionista">
+
+        <aside class="sidebar-recepcionista">
+
+            <div class="topo-sidebar">
+                <div class="icone-logo">+</div>
+
+                <h2>Clínica Bem Estar</h2>
+
+                <p>Painel Recepcionista</p>
+            </div>
+
+            <nav class="menu-recepcionista">
+                <a href="#inicio">Início</a>
+                <a href="#agenda">Agenda</a>
+                <a href="#consultas">Consultas</a>
+                <a href="#pacientes">Pacientes</a>
+                <a href="#perfil">Perfil</a>
+            </nav>
+
+            <a href="login.html" class="btn-sair">
+                Sair
+            </a>
+
+        </aside>
+
+        <main class="conteudo-recepcionista">
+
+            <header class="topo-recepcionista" id="inicio">
+
+                <div>
+                    <h1>Bem-vinda</h1>
+                    <p>Recepcionista da Clínica</p>
+                </div>
+
+                <img src="recepcionista.png" alt="Recepcionista">
+
+            </header>
+
+            <section class="cards-recepcionista">
+
+                <div class="card-recepcionista">
+                    <h3>Consultas Hoje</h3>
+                    <span id="consultasHojeRecepcao">0</span>
+                </div>
+
+                <div class="card-recepcionista">
+                    <h3>Pacientes Hoje</h3>
+                    <span id="pacientesHojeRecepcao">0</span>
+                </div>
+
+                <div class="card-recepcionista">
+                    <h3>Consultas Pendentes</h3>
+                    <span id="consultasPendentes">0</span>
+                </div>
+
+            </section>
+
+            <section class="bloco-recepcionista" id="agenda">
+
+                <div class="titulo-bloco">
+                    <h2>Agenda do Dia</h2>
+                </div>
+
+                <div id="agendaRecepcao">
+                    <p class="sem-consulta">
+                        Nenhuma consulta registrada no momento.
+                    </p>
+                </div>
+
+            </section>
+
+            <section class="bloco-recepcionista" id="consultas">
+
+                <div class="titulo-bloco">
+                    <h2>Consultas Agendadas</h2>
+                </div>
+
+                <div id="listaConsultasRecepcao">
+
+                </div>
+
+            </section>
+
+            <section class="bloco-recepcionista" id="pacientes">
+
+                <div class="titulo-bloco">
+                    <h2>Pacientes</h2>
+                </div>
+
+                <div id="listaPacientesRecepcao">
+
+                </div>
+
+            </section>
+            <section class="bloco-recepcionista" id="cadastroPaciente">
+
+    <div class="titulo-bloco">
+        <h2>Cadastrar Paciente Presencial</h2>
+    </div>
+
+    <form id="formCadastroRecepcao" class="form-recepcao">
+
+        <label>Nome completo</label>
+        <input type="text" id="nomeRecepcao" placeholder="Digite o nome do paciente">
+
+        <label>CPF</label>
+        <input type="text" id="cpfRecepcao" placeholder="Digite o CPF">
+
+        <label>Telefone</label>
+        <input type="text" id="telefoneRecepcao" placeholder="Digite o telefone">
+
+        <label>Data de nascimento</label>
+        <input type="date" id="nascimentoRecepcao">
+
+        <label>Email</label>
+        <input type="email" id="emailRecepcao" placeholder="Digite o email">
+
+        <button type="submit">Cadastrar Paciente</button>
+
+        <div id="mensagemCadastroRecepcao"></div>
+
+    </form>
+
+</section>
+
+            <section class="bloco-recepcionista" id="perfil">
+
+                <div class="titulo-bloco">
+                    <h2>Perfil da Recepcionista</h2>
+                </div>
+
+                <div class="perfil-recepcionista-card">
+                    <h3>Juliana Oliveira</h3>
+
+                    <p><strong>Cargo:</strong> Recepcionista</p>
+
+                    <p><strong>Responsabilidades:</strong> organização da agenda, confirmação de consultas, cadastro de pacientes e suporte aos médicos.</p>
+
+                    <p><strong>Horário:</strong> Segunda à Sexta - 07:00 às 18:00</p>
+                </div>
+
+            </section>
+
+        </main>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

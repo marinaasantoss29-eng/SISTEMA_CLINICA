@@ -1,0 +1,1730 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #e8f8f7, #f8fffb);
+    color: #123;
+}
+
+.cabecalho {
+    width: 100%;
+    padding: 20px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.icone-logo {
+    width: 48px;
+    height: 48px;
+    background-color: #0aa6a6;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 28px;
+}
+
+.logo h2 {
+    color: #087f8c;
+    font-size: 24px;
+}
+
+.logo p {
+    font-size: 12px;
+    color: #555;
+    text-transform: uppercase;
+}
+
+.menu {
+    display: flex;
+    gap: 25px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #123;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: #0aa6a6;
+}
+
+.botoes-topo {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.btn-login,
+.btn-cadastro {
+    text-decoration: none;
+    padding: 13px 28px;
+    border-radius: 14px;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.btn-login {
+    border: 2px solid #0b2c4d;
+    color: #0b2c4d;
+    background-color: white;
+}
+
+.btn-login:hover {
+    background-color: #0b2c4d;
+    color: white;
+}
+
+.btn-cadastro {
+    border: 2px solid #11b5c9;
+    background-color: #11b5c9;
+    color: white;
+}
+
+.btn-cadastro:hover {
+    background-color: #0d93a3;
+    border-color: #0d93a3;
+}
+
+.conteudo {
+    padding: 60px 7%;
+}
+
+.principal {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    flex-wrap: nowrap;
+}
+
+.texto-principal {
+    max-width: 620px;
+}
+
+.tag {
+    display: inline-block;
+    background-color: #d8f5f2;
+    color: #087f8c;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.texto-principal h1 {
+    font-size: 46px;
+    line-height: 1.2;
+    color: #073b4c;
+    margin-bottom: 20px;
+}
+
+.texto-principal p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #456;
+    margin-bottom: 25px;
+}
+
+.area-especialidade {
+    background-color: white;
+    padding: 22px;
+    border-radius: 18px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    margin-bottom: 25px;
+}
+
+.area-especialidade label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #073b4c;
+}
+
+.area-especialidade select {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #0aa6a6;
+    border-radius: 12px;
+    font-size: 16px;
+    outline: none;
+    background-color: white;
+    cursor: pointer;
+}
+
+.descricao-especialidade {
+    margin-top: 15px;
+    font-size: 15px;
+    color: #456;
+}
+
+.botoes-principal {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn-agendar,
+.btn-saiba {
+    text-decoration: none;
+    padding: 14px 22px;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+.btn-agendar {
+    background-color: #0aa6a6;
+    color: white;
+}
+
+.btn-saiba {
+    border: 2px solid #0aa6a6;
+    color: #0aa6a6;
+}
+
+.card-info {
+    width: 280px;
+    background: linear-gradient(135deg, #0aa6a6, #5ecf8c);
+    color: white;
+    padding: 32px;
+    border-radius: 28px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card-info h3 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.card-info p {
+    font-size: 17px;
+    margin-bottom: 14px;
+}
+
+.rodape{
+    background: white;
+    padding: 20px 7%;
+    border-top: 1px solid #dfe8ec;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+}
+
+@media (max-width: 900px) {
+    .cabecalho {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .principal {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .texto-principal h1 {
+        font-size: 34px;
+    }
+
+    .card-info {
+        width: 100%;
+    }
+}
+.item-rodape img{
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+.info-rodape{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+    flex-wrap: wrap;
+}
+.item-rodape{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #4f6070;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.banner-imagem img{
+    width: 420px;
+    height: 520px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 35px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+/* TELA DE LOGIN */
+
+.pagina-login {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #eef9ff, #e4f7f7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    padding: 40px 7%;
+}
+
+.caixa-login {
+    width: 430px;
+    background: white;
+    padding: 40px;
+    border-radius: 28px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.10);
+}
+
+.logo-login {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.logo-login .icone-logo {
+    margin: 0 auto 12px auto;
+}
+
+.logo-login h1 {
+    color: #082b4c;
+    font-size: 36px;
+}
+
+.logo-login p {
+    color: #5d6a75;
+    font-size: 14px;
+}
+
+.caixa-login h2 {
+    text-align: center;
+    color: #082b4c;
+    margin-bottom: 25px;
+}
+
+.caixa-login label {
+    display: block;
+    margin-bottom: 7px;
+    color: #082b4c;
+    font-weight: bold;
+}
+
+.caixa-login input,
+.caixa-login select {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 18px;
+    border: 1px solid #d8e0e6;
+    border-radius: 12px;
+    font-size: 15px;
+    outline: none;
+}
+
+.caixa-login input:focus,
+.caixa-login select:focus {
+    border-color: #11b5c9;
+}
+
+.esqueci {
+    display: block;
+    text-align: right;
+    color: #11b5c9;
+    text-decoration: none;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.caixa-login button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 14px;
+    background: #11b5c9;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.caixa-login button:hover {
+    background: #0d93a3;
+}
+
+.criar-conta {
+    text-align: center;
+    margin-top: 20px;
+    color: #5d6a75;
+}
+
+.criar-conta a {
+    color: #11b5c9;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.voltar-inicio {
+    display: block;
+    text-align: center;
+    margin-top: 18px;
+    color: #082b4c;
+    text-decoration: none;
+}
+
+.imagem-area-login {
+   width: 100%;
+
+    height: auto;
+
+    object-fit: contain;
+
+    border-radius: 32px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+.imagem-area-login img {
+    width: 100%;
+    height: 560px;
+    object-fit: cover;
+    border-radius: 32px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+@media (max-width: 950px) {
+    .pagina-login {
+        flex-direction: column;
+    }
+
+    .imagem-area-login {
+        width: 100%;
+    }
+
+    .imagem-area-login img {
+        height: 350px;
+    }
+}
+
+/* TELA DE CADASTRO */
+
+.pagina-cadastro {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #eef9ff, #e4f7f7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    padding: 40px 7%;
+}
+
+.caixa-cadastro {
+    width: 480px;
+    background: white;
+    padding: 38px;
+    border-radius: 28px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.10);
+}
+
+.logo-cadastro {
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+.logo-cadastro .icone-logo {
+    margin: 0 auto 12px auto;
+}
+
+.logo-cadastro h1 {
+    color: #082b4c;
+    font-size: 34px;
+}
+
+.logo-cadastro p {
+    color: #5d6a75;
+    font-size: 14px;
+}
+
+.caixa-cadastro h2 {
+    text-align: center;
+    color: #082b4c;
+    margin-bottom: 24px;
+}
+
+.caixa-cadastro label {
+    display: block;
+    margin-bottom: 6px;
+    color: #082b4c;
+    font-weight: bold;
+}
+
+.caixa-cadastro input {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 15px;
+    border: 1px solid #d8e0e6;
+    border-radius: 12px;
+    font-size: 15px;
+    outline: none;
+}
+
+.caixa-cadastro input:focus {
+    border-color: #11b5c9;
+}
+
+.caixa-cadastro button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 14px;
+    background: #11b5c9;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+.caixa-cadastro button:hover {
+    background: #0d93a3;
+}
+
+.login-link {
+    text-align: center;
+    margin-top: 20px;
+    color: #5d6a75;
+}
+
+.login-link a {
+    color: #11b5c9;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.imagem-area-cadastro {
+    width: 100%;
+
+    height: auto;
+
+    object-fit: contain;
+
+    border-radius: 32px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+.imagem-area-cadastro img {
+    width: 100%;
+    height: 620px;
+    object-fit: cover;
+    border-radius: 32px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+@media (max-width: 950px) {
+    .pagina-cadastro {
+        flex-direction: column;
+    }
+
+    .imagem-area-cadastro {
+        width: 100%;
+    }
+
+    .imagem-area-cadastro img {
+        height: 350px;
+    }
+}
+#mensagemCadastro {
+    margin-top: 18px;
+    padding: 12px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: bold;
+    display: none;
+}
+
+.sucesso {
+    display: block !important;
+    background-color: #d9f8e8;
+    color: #0b7a3b;
+    border: 1px solid #67c98d;
+}
+
+.erro {
+    display: block !important;
+    background-color: #ffe1e1;
+    color: #a80000;
+    border: 1px solid #e26b6b;
+}
+
+.btn-fazer-agendamento {
+    display: none;
+    text-align: center;
+    margin-top: 15px;
+    padding: 14px;
+    border-radius: 14px;
+    background-color: #11b5c9;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-fazer-agendamento:hover {
+    background-color: #0d93a3;
+}
+/* AGENDAMENTO */
+
+.pagina-agendamento{
+    min-height: 100vh;
+
+    background: linear-gradient(135deg,#eef9ff,#e3f8f4);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 50px;
+
+    padding: 40px 7%;
+}
+
+.caixa-agendamento{
+    width: 470px;
+
+    background: white;
+
+    padding: 40px;
+
+    border-radius: 30px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.10);
+}
+
+.logo-agendamento{
+    text-align: center;
+
+    margin-bottom: 25px;
+}
+
+.logo-agendamento .icone-logo{
+    margin: 0 auto 12px auto;
+}
+
+.logo-agendamento h1{
+    color: #082b4c;
+
+    font-size: 36px;
+}
+
+.logo-agendamento p{
+    color: #5d6a75;
+
+    font-size: 14px;
+}
+
+.caixa-agendamento h2{
+    text-align: center;
+
+    color: #082b4c;
+
+    margin-bottom: 25px;
+}
+
+.caixa-agendamento label{
+    display: block;
+
+    margin-bottom: 7px;
+
+    color: #082b4c;
+
+    font-weight: bold;
+}
+
+.caixa-agendamento input,
+.caixa-agendamento select{
+    width: 100%;
+
+    padding: 14px;
+
+    margin-bottom: 18px;
+
+    border: 1px solid #d8e0e6;
+
+    border-radius: 12px;
+
+    font-size: 15px;
+
+    outline: none;
+}
+
+.caixa-agendamento input:focus,
+.caixa-agendamento select:focus{
+    border-color: #11b5c9;
+}
+
+.caixa-agendamento button{
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 14px;
+
+    background: #11b5c9;
+
+    color: white;
+
+    font-size: 17px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.caixa-agendamento button:hover{
+    background: #0d93a3;
+}
+
+.imagem-area-agendamento{
+    width: 520px;
+}
+
+.imagem-area-agendamento img{
+    width: 100%;
+
+    height: auto;
+
+    object-fit: contain;
+
+    border-radius: 32px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+#mensagemAgendamento{
+    margin-top: 18px;
+
+    padding: 12px;
+
+    border-radius: 10px;
+
+    text-align: center;
+
+    font-weight: bold;
+
+    display: none;
+}
+
+@media(max-width: 950px){
+
+    .pagina-agendamento{
+        flex-direction: column;
+    }
+
+    .imagem-area-agendamento{
+        width: 100%;
+    }
+
+    .imagem-area-agendamento img{
+        height: 350px;
+    }
+}
+/* TELA DE CONFIRMAÇÃO */
+
+.pagina-confirmacao {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #12a9b5, #8be35f);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+
+.caixa-confirmacao {
+    width: 520px;
+    background: rgba(255, 255, 255, 0.92);
+    padding: 45px;
+    border-radius: 30px;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.15);
+}
+
+.logo-confirmacao {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.logo-confirmacao .icone-logo {
+    margin: 0 auto 12px auto;
+}
+
+.logo-confirmacao h1 {
+    color: #082b4c;
+    font-size: 34px;
+}
+
+.logo-confirmacao p {
+    color: #5d6a75;
+    font-size: 14px;
+}
+
+.caixa-confirmacao h2 {
+    color: #082b4c;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.icone-sucesso {
+    width: 120px;
+    height: 120px;
+    border: 8px solid #12c94b;
+    color: #12c94b;
+    border-radius: 50%;
+    margin: 0 auto 25px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 75px;
+    font-weight: bold;
+    animation: cair 0.8s ease;
+}
+
+@keyframes cair {
+    0% {
+        transform: translateY(-120px) scale(0.7);
+        opacity: 0;
+    }
+
+    70% {
+        transform: translateY(10px) scale(1.08);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(0) scale(1);
+    }
+}
+
+.caixa-confirmacao h3 {
+    color: #082b4c;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.caixa-confirmacao p {
+    color: #405161;
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+
+.botoes-confirmacao {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.btn-confirmacao {
+    background: #000;
+    color: white;
+    padding: 14px 24px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.link-consultas {
+    color: #082b4c;
+    font-weight: bold;
+    text-decoration: underline;
+}
+.btn-concluido{
+    width: 100%;
+
+    padding: 16px;
+
+    border: none;
+
+    border-radius: 16px;
+
+    background: linear-gradient(135deg,#11b5c9,#14d48a);
+
+    color: white;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    margin-top: 10px;
+}
+
+.btn-concluido:hover{
+    transform: translateY(-2px);
+
+    box-shadow: 0 8px 18px rgba(17,181,201,0.30);
+}
+/* TELA DE ERRO NO AGENDAMENTO */
+
+.pagina-erro-agendamento {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ff6b6b, #ffd6d6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+
+.caixa-erro-agendamento {
+    width: 520px;
+    background: rgba(255, 255, 255, 0.94);
+    padding: 45px;
+    border-radius: 30px;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.15);
+}
+
+.caixa-erro-agendamento h2 {
+    color: #7a0000;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.icone-erro {
+    width: 120px;
+    height: 120px;
+    border: 8px solid #e60000;
+    color: #e60000;
+    border-radius: 50%;
+    margin: 0 auto 25px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 75px;
+    font-weight: bold;
+    animation: cair 0.8s ease;
+}
+
+.caixa-erro-agendamento p {
+    color: #4a1f1f;
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+
+.btn-tentar {
+    background: #e60000;
+    color: white;
+    padding: 14px 24px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-tentar:hover {
+    background: #b80000;
+}
+/* ÁREA DO MÉDICO */
+
+.painel-medico{
+    display: flex;
+    min-height: 100vh;
+    background: #f4fbff;
+}
+
+/* SIDEBAR */
+
+.sidebar-medico{
+    width: 270px;
+    background: linear-gradient(180deg,#11b5c9,#0d8d9d);
+
+    padding: 35px 25px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    color: white;
+}
+
+.topo-sidebar{
+    text-align: center;
+}
+
+.topo-sidebar .icone-logo{
+    margin: 0 auto 15px auto;
+}
+
+.topo-sidebar h2{
+    font-size: 32px;
+}
+
+.topo-sidebar p{
+    margin-top: 6px;
+    opacity: 0.9;
+}
+
+.menu-medico{
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+
+    margin-top: 50px;
+}
+
+.menu-medico a{
+    text-decoration: none;
+    color: white;
+
+    padding: 14px;
+
+    border-radius: 12px;
+
+    transition: 0.3s;
+}
+
+.menu-medico a:hover{
+    background: rgba(255,255,255,0.15);
+}
+
+.btn-sair{
+    text-decoration: none;
+
+    background: white;
+    color: #0d8d9d;
+
+    padding: 14px;
+
+    border-radius: 14px;
+
+    text-align: center;
+
+    font-weight: bold;
+}
+
+
+
+.conteudo-medico{
+    flex: 1;
+    padding: 40px;
+}
+
+.topo-medico{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 40px;
+}
+
+.topo-medico h1{
+    color: #082b4c;
+    font-size: 36px;
+}
+
+.topo-medico p{
+    color: #5d6a75;
+    margin-top: 8px;
+}
+
+.topo-medico img{
+    width: 85px;
+    height: 85px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+}
+
+/* CARDS */
+
+.cards-medico{
+    display: flex;
+    gap: 25px;
+
+    margin-bottom: 40px;
+
+    flex-wrap: wrap;
+}
+
+.card-medico{
+    flex: 1;
+
+    min-width: 220px;
+
+    background: white;
+
+    padding: 28px;
+
+    border-radius: 24px;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.card-medico h3{
+    color: #5d6a75;
+    margin-bottom: 15px;
+}
+
+.card-medico span{
+    color: #082b4c;
+    font-size: 42px;
+    font-weight: bold;
+}
+
+/* AGENDA */
+
+.agenda-medico{
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 24px;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.titulo-agenda{
+    margin-bottom: 25px;
+}
+
+.titulo-agenda h2{
+    color: #082b4c;
+}
+
+.consulta-item{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 18px 0;
+
+    border-bottom: 1px solid #e3edf2;
+}
+
+.consulta-item h3{
+    color: #082b4c;
+}
+
+.consulta-item p{
+    color: #5d6a75;
+    margin-top: 5px;
+}
+
+.status{
+    padding: 10px 16px;
+
+    border-radius: 30px;
+
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.confirmado{
+    background: #d8f8e5;
+    color: #10984b;
+}
+
+.pendente{
+    background: #fff2cf;
+    color: #d49a00;
+}
+
+.cancelado{
+    background: #ffdcdc;
+    color: #d10000;
+}
+
+@media(max-width: 900px){
+
+    .painel-medico{
+        flex-direction: column;
+    }
+
+    .sidebar-medico{
+        width: 100%;
+    }
+
+    .topo-medico{
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+}
+html {
+    scroll-behavior: smooth;
+}
+
+.agenda-medico {
+    margin-bottom: 30px;
+}
+
+.agenda-disponivel p {
+    background: #f4fbff;
+    padding: 14px;
+    border-radius: 12px;
+    margin-top: 12px;
+    color: #082b4c;
+}
+
+.sem-consulta {
+    background: #f4fbff;
+    color: #5d6a75;
+    padding: 18px;
+    border-radius: 14px;
+    margin-top: 15px;
+    text-align: center;
+}
+
+.consulta-detalhada {
+    background: #f8fcff;
+    border-left: 6px solid #11b5c9;
+    padding: 20px;
+    border-radius: 16px;
+    margin-top: 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.consulta-detalhada h3 {
+    color: #082b4c;
+    margin-bottom: 10px;
+}
+
+.consulta-detalhada p {
+    color: #5d6a75;
+    margin-bottom: 6px;
+}
+
+.paciente-card {
+    background: #f8fcff;
+    padding: 18px;
+    border-radius: 16px;
+    margin-top: 15px;
+    border-left: 6px solid #14d48a;
+}
+
+.paciente-card h3 {
+    color: #082b4c;
+    margin-bottom: 8px;
+}
+
+.paciente-card p {
+    color: #5d6a75;
+    margin-bottom: 5px;
+}
+
+.perfil-medico-card {
+    background: #f8fcff;
+    padding: 22px;
+    border-radius: 18px;
+    border-left: 6px solid #11b5c9;
+    margin-top: 15px;
+}
+
+.perfil-medico-card h3 {
+    color: #082b4c;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.perfil-medico-card p {
+    color: #5d6a75;
+    margin-bottom: 8px;
+}
+/* ÁREA DA RECEPCIONISTA */
+
+.painel-recepcionista{
+    display: flex;
+    min-height: 100vh;
+    background: #f4fbff;
+}
+
+.sidebar-recepcionista{
+    width: 270px;
+    background: linear-gradient(180deg,#14b86d,#0f8a54);
+
+    padding: 35px 25px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    color: white;
+}
+
+.menu-recepcionista{
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+
+    margin-top: 50px;
+}
+
+.menu-recepcionista a{
+    text-decoration: none;
+    color: white;
+
+    padding: 14px;
+
+    border-radius: 12px;
+
+    transition: 0.3s;
+}
+
+.menu-recepcionista a:hover{
+    background: rgba(255,255,255,0.15);
+}
+
+.conteudo-recepcionista{
+    flex: 1;
+    padding: 40px;
+}
+
+.topo-recepcionista{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 40px;
+}
+
+.topo-recepcionista h1{
+    color: #082b4c;
+    font-size: 36px;
+}
+
+.topo-recepcionista p{
+    color: #5d6a75;
+    margin-top: 8px;
+}
+
+.topo-recepcionista img{
+    width: 85px;
+    height: 85px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+}
+
+.cards-recepcionista{
+    display: flex;
+    gap: 25px;
+
+    margin-bottom: 40px;
+
+    flex-wrap: wrap;
+}
+
+.card-recepcionista{
+    flex: 1;
+
+    min-width: 220px;
+
+    background: white;
+
+    padding: 28px;
+
+    border-radius: 24px;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.card-recepcionista h3{
+    color: #5d6a75;
+    margin-bottom: 15px;
+}
+
+.card-recepcionista span{
+    color: #082b4c;
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.bloco-recepcionista{
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 24px;
+
+    margin-bottom: 30px;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.titulo-bloco{
+    margin-bottom: 25px;
+}
+
+.titulo-bloco h2{
+    color: #082b4c;
+}
+
+.perfil-recepcionista-card{
+    background: #f8fcff;
+
+    padding: 22px;
+
+    border-radius: 18px;
+
+    border-left: 6px solid #14b86d;
+}
+
+.perfil-recepcionista-card h3{
+    color: #082b4c;
+    margin-bottom: 14px;
+}
+
+.perfil-recepcionista-card p{
+    color: #5d6a75;
+    margin-bottom: 10px;
+}
+
+@media(max-width: 900px){
+
+    .painel-recepcionista{
+        flex-direction: column;
+    }
+
+    .sidebar-recepcionista{
+        width: 100%;
+    }
+
+    .topo-recepcionista{
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+}
+/* CADASTRO DE PACIENTE PELA RECEPÇÃO */
+
+.form-recepcao {
+    display: grid;
+    gap: 12px;
+}
+
+.form-recepcao label {
+    color: #082b4c;
+    font-weight: bold;
+}
+
+.form-recepcao input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #d8e0e6;
+    border-radius: 12px;
+    font-size: 15px;
+    outline: none;
+}
+
+.form-recepcao input:focus {
+    border-color: #14b86d;
+}
+
+.form-recepcao button {
+    margin-top: 10px;
+    padding: 15px;
+    border: none;
+    border-radius: 14px;
+    background: #14b86d;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.form-recepcao button:hover {
+    background: #0f8a54;
+}
+
+#mensagemCadastroRecepcao {
+    display: none;
+    padding: 12px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: bold;
+}
+/* ÁREA DO ADMINISTRADOR */
+
+.painel-admin {
+    display: flex;
+    min-height: 100vh;
+    background: #f4fbff;
+}
+
+.sidebar-admin {
+    width: 270px;
+    background: linear-gradient(180deg, #082b4c, #115f7a);
+    padding: 35px 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: white;
+}
+
+.menu-admin {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-top: 50px;
+}
+
+.menu-admin a {
+    text-decoration: none;
+    color: white;
+    padding: 14px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.menu-admin a:hover {
+    background: rgba(255,255,255,0.15);
+}
+
+.conteudo-admin {
+    flex: 1;
+    padding: 40px;
+}
+
+.topo-admin {
+    margin-bottom: 40px;
+}
+
+.topo-admin h1 {
+    color: #082b4c;
+    font-size: 36px;
+}
+
+.topo-admin p {
+    color: #5d6a75;
+    margin-top: 8px;
+}
+
+.cards-admin {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.card-admin {
+    flex: 1;
+    min-width: 220px;
+    background: white;
+    padding: 28px;
+    border-radius: 24px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.card-admin h3 {
+    color: #5d6a75;
+    margin-bottom: 15px;
+}
+
+.card-admin span {
+    color: #082b4c;
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.bloco-admin {
+    background: white;
+    padding: 30px;
+    border-radius: 24px;
+    margin-bottom: 30px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.grid-admin {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.medico-admin-card,
+.perfil-admin-card,
+.relatorio-admin {
+    background: #f8fcff;
+    padding: 22px;
+    border-radius: 18px;
+    border-left: 6px solid #115f7a;
+}
+
+.medico-admin-card h3,
+.perfil-admin-card h3 {
+    color: #082b4c;
+    margin-bottom: 12px;
+}
+
+.medico-admin-card p,
+.perfil-admin-card p,
+.relatorio-admin p {
+    color: #5d6a75;
+    margin-bottom: 8px;
+}
+
+@media(max-width: 900px) {
+    .painel-admin {
+        flex-direction: column;
+    }
+
+    .sidebar-admin {
+        width: 100%;
+    }
+}
+.copyright{
+    color: #7b8b99;
+
+    font-size: 14px;
+
+    text-align: center;
+
+    margin-top: 2px;
+}
+/* ÁREA DO PACIENTE */
+
+.painel-paciente {
+    display: flex;
+    min-height: 100vh;
+    background: #f4fbff;
+}
+
+.sidebar-paciente {
+    width: 270px;
+    background: linear-gradient(180deg, #11b5c9, #0d8d9d);
+    padding: 35px 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: white;
+}
+
+.menu-paciente {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-top: 50px;
+}
+
+.menu-paciente a {
+    text-decoration: none;
+    color: white;
+    padding: 14px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.menu-paciente a:hover {
+    background: rgba(255,255,255,0.15);
+}
+
+.conteudo-paciente {
+    flex: 1;
+    padding: 40px;
+}
+
+.topo-paciente {
+    margin-bottom: 40px;
+}
+
+.topo-paciente h1 {
+    color: #082b4c;
+    font-size: 36px;
+}
+
+.topo-paciente p {
+    color: #5d6a75;
+    margin-top: 8px;
+}
+
+.cards-paciente {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.card-paciente {
+    flex: 1;
+    min-width: 220px;
+    background: white;
+    padding: 28px;
+    border-radius: 24px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.card-paciente h3 {
+    color: #5d6a75;
+    margin-bottom: 15px;
+}
+
+.card-paciente span {
+    color: #082b4c;
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.bloco-paciente {
+    background: white;
+    padding: 30px;
+    border-radius: 24px;
+    margin-bottom: 30px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.btn-cancelar-consulta {
+    margin-top: 12px;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 12px;
+    background: #e60000;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-cancelar-consulta:hover {
+    background: #b80000;
+}
+
+@media(max-width: 900px) {
+    .painel-paciente {
+        flex-direction: column;
+    }
+
+    .sidebar-paciente {
+        width: 100%;
+    }
+}

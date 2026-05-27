@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica Bem Estar - Início</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="cabecalho">
+        <div class="logo">
+            <div class="icone-logo">+</div>
+            <div>
+                <h2>Clínica Bem Estar</h2>
+                <p>Clínica Bem Estar- Sistema de Agendamento Online</p>
+            </div>
+        </div>
+
+        <nav class="menu">
+            <a href="#">Início</a>
+            <a href="#">Serviços</a>
+            <a href="#">Contato</a>
+            <a href="#">Sobre a Clínica</a>
+        </nav>
+
+        <div class="botoes-topo">
+            <a href="login.html" class="btn-login">Login</a>
+            <a href="cadastro.html" class="btn-cadastro">Cadastrar-se</a>
+        </div>
+    </header>
+
+    <main class="conteudo">
+        <section class="principal">
+            <div class="texto-principal">
+                <span class="tag">Clínica médica online</span>
+
+                <h1>Agende sua consulta de forma rápida e segura</h1>
+
+                
+
+                <div class="area-especialidade">
+                    <label for="especialidade">Especialidade</label>
+
+                    <select id="especialidade" onchange="mostrarDescricao()">
+                        <option value="">Selecione uma especialidade</option>
+                        <option value="clinica">Clínica Geral</option>
+                        <option value="cardiologia">Cardiologia</option>
+                        <option value="pediatria">Pediatria</option>
+                        <option value="dermatologia">Dermatologia</option>
+                        <option value="ginecologia">Ginecologia</option>
+                        <option value="ortopedia">Ortopedia</option>
+                        <option value="oftalmologia">Oftalmologia</option>
+                        <option value="neurologia">Neurologia</option>
+                    </select>
+
+                    <p id="descricao" class="descricao-especialidade">
+                        Selecione uma especialidade para ver uma breve descrição.
+                    </p>
+                </div>
+            </div>
+            <div class="card-info">
+                <h3>Atendimento prático</h3>
+                <p>✔ Agendamento online</p>
+                <p>✔ Confirmação por e-mail e WhatsApp</p>
+                <p>✔ Médicos e horários disponíveis</p>
+                <p>✔ Acesso pelo celular ou computador</p>
+            </div>
+            <div class="banner-imagem">
+                <img src="clinicaBemEstar.png" alt="Recepção da clínica médica">
+            </div>
+        </section>
+
+       
+</footer>
+    </main>
+    <footer class="rodape">
+
+            <div class="info-rodape">
+
+            <div class="item-rodape">
+                <img src="instagram.png">
+                <span>@clinicabemestar</span>
+            </div>
+
+            <div class="linha-rodape"></div>
+
+            <div class="item-rodape">
+                <img src="whatsapp.png">
+                <span>(89) 99999-9999</span>
+            </div>
+
+            <div class="linha-rodape"></div>
+
+            <div class="item-rodape">
+                <img src="localizacao.png">
+                <span>Corrente - PI</span>
+            </div>
+        </div>
+            
+    <p class="copyright">
+        © 2026 Clínica Bem Estar - Todos os direitos reservados.
+    </p>
+
+    <script src="script.js"></script>
+</body>
+</html>

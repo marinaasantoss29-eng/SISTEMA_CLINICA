@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Área do Administrador - Clínica Bem Estar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section class="painel-admin">
+
+        <aside class="sidebar-admin">
+
+            <div class="topo-sidebar">
+                <div class="icone-logo">+</div>
+                <h2>Clínica Bem Estar</h2>
+                <p>Painel Administrador</p>
+            </div>
+
+            <nav class="menu-admin">
+                <a href="#inicio">Início</a>
+                <a href="#consultas">Consultas</a>
+                <a href="#medicos">Médicos</a>
+                <a href="#pacientes">Pacientes</a>
+                <a href="#relatorios">Relatórios</a>
+                <a href="#perfil">Perfil</a>
+            </nav>
+
+            <a href="login.html" class="btn-sair">Sair</a>
+
+        </aside>
+
+        <main class="conteudo-admin">
+
+            <header class="topo-admin" id="inicio">
+                <div>
+                    <h1>Bem-vindo(a), Administrador</h1>
+                    <p>Controle geral do sistema da clínica</p>
+                </div>
+            </header>
+
+            <section class="cards-admin">
+
+                <div class="card-admin">
+                    <h3>Total de Consultas</h3>
+                    <span id="totalConsultasAdmin">0</span>
+                </div>
+
+                <div class="card-admin">
+                    <h3>Total de Pacientes</h3>
+                    <span id="totalPacientesAdmin">0</span>
+                </div>
+
+                <div class="card-admin">
+                    <h3>Médicos Cadastrados</h3>
+                    <span>30</span>
+                </div>
+
+                <div class="card-admin">
+                    <h3>Consultas Confirmadas</h3>
+                    <span id="consultasConfirmadasAdmin">0</span>
+                </div>
+
+            </section>
+
+            <section class="bloco-admin" id="consultas">
+                <div class="titulo-bloco">
+                    <h2>Consultas do Sistema</h2>
+                    <p>Visualização geral das consultas realizadas na clínica.</p>
+                </div>
+
+                <div id="listaConsultasAdmin">
+                    <p class="sem-consulta">Nenhuma consulta cadastrada no momento.</p>
+                </div>
+            </section>
+
+            <section class="bloco-admin" id="medicos">
+                <div class="titulo-bloco">
+                    <h2>Médicos</h2>
+                    <p>Profissionais disponíveis no sistema.</p>
+                </div>
+
+                <div class="grid-admin">
+
+                    <div class="medico-admin-card">
+                        <h3>Dra. Maria Souza</h3>
+                        <p><strong>Especialidade:</strong> Cardiologia</p>
+                        <p><strong>CRM:</strong> 00000/BA</p>
+                        <span class="status confirmado">Ativo</span>
+                    </div>
+
+                    <div class="medico-admin-card">
+                        <h3>Dr. João Silva</h3>
+                        <p><strong>Especialidade:</strong> Clínica Geral</p>
+                        <p><strong>CRM:</strong> 11111/BA</p>
+                        <span class="status confirmado">Ativo</span>
+                    </div>
+
+                    <div class="medico-admin-card">
+                        <h3>Dra. Fernanda Lima</h3>
+                        <p><strong>Especialidade:</strong> Dermatologia</p>
+                        <p><strong>CRM:</strong> 22222/BA</p>
+                        <span class="status confirmado">Ativo</span>
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="bloco-admin" id="pacientes">
+                <div class="titulo-bloco">
+                    <h2>Pacientes</h2>
+                    <p>Pacientes cadastrados pelo sistema ou pela recepção.</p>
+                </div>
+
+                <div id="listaPacientesAdmin">
+                    <p class="sem-consulta">Nenhum paciente cadastrado no momento.</p>
+                </div>
+            </section>
+
+            <section class="bloco-admin" id="relatorios">
+                <div class="titulo-bloco">
+                    <h2>Relatórios</h2>
+                    <p>Acompanhamento básico da clínica.</p>
+                </div>
+
+                <div class="relatorio-admin">
+                    <p><strong>Consultas realizadas:</strong> <span id="relatorioConsultas">0</span></p>
+                    <p><strong>Pacientes cadastrados:</strong> <span id="relatorioPacientes">0</span></p>
+                    <p><strong>Status predominante:</strong> Confirmada</p>
+                </div>
+            </section>
+
+            <section class="bloco-admin" id="perfil">
+                <div class="titulo-bloco">
+                    <h2>Perfil do Administrador</h2>
+                </div>
+
+                <div class="perfil-admin-card">
+                    <h3>Administrador Geral</h3>
+                    <p><strong>Cargo:</strong> Administrador do Sistema</p>
+                    <p><strong>Função:</strong> acompanhar consultas, médicos, pacientes e relatórios da clínica.</p>
+                    <p><strong>Acesso:</strong> controle geral do sistema MedAgende.</p>
+                </div>
+            </section>
+
+        </main>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

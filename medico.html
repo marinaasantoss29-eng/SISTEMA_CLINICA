@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Área do Médico - Clínica Bem Estar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section class="painel-medico">
+
+        <aside class="sidebar-medico">
+            <div class="topo-sidebar">
+                <div class="icone-logo">+</div>
+                <h2>Clínica Bem Estar</h2>
+                <p>Painel Médico</p>
+            </div>
+
+            <nav class="menu-medico">
+                <a href="#inicio">Início</a>
+                <a href="#agenda">Minha Agenda</a>
+                <a href="#consultas">Consultas</a>
+                <a href="#pacientes">Pacientes</a>
+                <a href="#perfil">Perfil</a>
+            </nav>
+
+            <a href="login.html" class="btn-sair">Sair</a>
+        </aside>
+
+        <main class="conteudo-medico">
+
+            <header class="topo-medico" id="inicio">
+                <div>
+                    <h1>Bem-vindo(a), Dra. Maria Souza</h1>
+                    <p>Cardiologia</p>
+                </div>
+            </header>
+
+            <section class="cards-medico">
+                <div class="card-medico">
+                    <h3>Consultas Hoje</h3>
+                    <span id="totalConsultas">0</span>
+                </div>
+
+                <div class="card-medico">
+                    <h3>Pacientes</h3>
+                    <span id="totalPacientes">0</span>
+                </div>
+
+                <div class="card-medico">
+                    <h3>Horários Disponíveis</h3>
+                    <span id="horariosDisponiveis">0</span>
+                </div>
+            </section>
+
+            <section class="agenda-medico" id="agenda">
+                <h2>Minha Agenda</h2>
+
+                <div class="agenda-disponivel">
+                    <p><strong>21/05/2026:</strong> 09:00, 10:00, 11:00</p>
+                    <p><strong>23/05/2026:</strong> 13:00, 14:00, 15:00</p>
+                </div>
+            </section>
+
+            <section class="agenda-medico" id="consultas">
+                <h2>Consultas Agendadas</h2>
+
+                <div id="listaConsultasMedico">
+                    <!-- As consultas aparecem aqui pelo JavaScript -->
+                </div>
+            </section>
+
+            <section class="agenda-medico" id="pacientes">
+                <h2>Pacientes</h2>
+
+                <div id="listaPacientesMedico">
+                    <!-- Os pacientes aparecem aqui -->
+                </div>
+            </section>
+
+            <section class="agenda-medico" id="perfil">
+                <h2>Perfil do Médico</h2>
+
+                <div class="perfil-medico-card">
+                    <h3>Dra. Maria Souza</h3>
+                    <p><strong>Especialidade:</strong> Cardiologia</p>
+                    <p><strong>CRM:</strong> 00000/BA</p>
+                    <p><strong>Sobre:</strong> Médica cardiologista responsável por acompanhar a saúde do coração e circulação dos pacientes.</p>
+                    <p><strong>Agenda disponível:</strong> Segunda, Quarta e Sexta</p>
+                </div>
+            </section>
+
+        </main>
+
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
