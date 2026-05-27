@@ -1,0 +1,26 @@
+[
+    {
+        "nome": "klesly",
+        "cpf": "09981472301",
+        "telefone": "89999279417",
+        "nascimento": "2006-08-13",
+        "email": "kleslyrocha@gmail.com",
+        "senha": "$2y$10$i6vzBq2J0jWTXAg0IyjtSOwRK65NYVY1tZTjjrWf3BwGY7D6Pk9lK"
+    },
+    {
+        "nome": "natalia alves",
+        "cpf": "110.317.143-75",
+        "telefone": "89 99945-1234",
+        "nascimento": "1987-05-31",
+        "email": "natalia@gamil.com",
+        "senha": "$2y$10$Yi.4lNHi5Y\/fiPSY5T2KU.foAHfCMqcI1H8yv0lR2hH5HULLwnGYq"
+    },
+    {
+        "nome": "Marina Alves",
+        "cpf": "110.092.123-76",
+        "telefone": "89 99945-1234",
+        "nascimento": "1973-02-05",
+        "email": "marinasantos@gmail.com",
+        "senha": "$2y$10$8mOukklC5JYkyKXDPMBjTODkk\/NM0nacaIpeImNjHlbbGCO.NX61i"
+    }
+]

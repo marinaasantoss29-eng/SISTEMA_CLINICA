@@ -1,15 +1,13 @@
 <?php
 
-include("conexao.php");
-
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
-    $nome = $_POST["nome"];
-    $cpf = $_POST["cpf"];
-    $telefone = $_POST["telefone"];
-    $nascimento = $_POST["nascimento"];
-    $email = $_POST["email"];
-    $senha = $_POST["senha"];
+    $nome = $_POST["nome"] ?? "";
+    $cpf = $_POST["cpf"] ?? "";
+    $telefone = $_POST["telefone"] ?? "";
+    $nascimento = $_POST["nascimento"] ?? "";
+    $email = $_POST["email"] ?? "";
+    $senha = $_POST["senha"] ?? "";
 
     if (
         empty($nome) ||
@@ -19,32 +17,30 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         empty($email) ||
         empty($senha)
     ) {
-        echo "Erro: preencha todos os campos.";
+        echo "Erro: preencher todos os campos.";
         exit;
     }
 
-    $senhaCriptografada = password_hash($senha, PASSWORD_DEFAULT);
+    $arquivo = "dados/pacientes.json";
 
-    $sqlUsuario = "INSERT INTO usuarios (nome, email, senha, tipo)
-                   VALUES ('$nome', '$email', '$senhaCriptografada', 'paciente')";
+    $dadosJson = file_get_contents($arquivo);
+    $pacientes = json_decode($dadosJson, true);
 
-    if (mysqli_query($conexao, $sqlUsuario)) {
+    $novoPaciente = [
+        "nome" => $nome,
+        "cpf" => $cpf,
+        "telefone" => $telefone,
+        "nascimento" => $nascimento,
+        "email" => $email,
+        "senha" => password_hash($senha, PASSWORD_DEFAULT)
+    ];
 
-        $idUsuario = mysqli_insert_id($conexao);
+    $pacientes[] = $novoPaciente;
 
-        $sqlPaciente = "INSERT INTO pacientes (id_usuario, cpf, telefone, data_nascimento)
-                        VALUES ('$idUsuario', '$cpf', '$telefone', '$nascimento')";
+    file_put_contents($arquivo, json_encode($pacientes, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE));
 
-        if (mysqli_query($conexao, $sqlPaciente)) {
-            header("Location: agendamento.html");
-            exit;
-        } else {
-            echo "Erro ao cadastrar paciente: " . mysqli_error($conexao);
-        }
-
-    } else {
-        echo "Erro ao cadastrar usuário: " . mysqli_error($conexao);
-    }
+    header("Location: agendamento.html");
+    exit;
 
 } else {
     echo "Acesso inválido.";
